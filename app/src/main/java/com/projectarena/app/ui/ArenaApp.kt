@@ -569,8 +569,7 @@ private fun HomeDashboard(
                                 onClick = { onToggleMia(lane) }
                             ) {
                                 Text(
-                                    text = if (isActive) "${lane.label}
-${rem}s" else lane.label,
+                                    text = if (isActive) "${lane.label}\n${rem}s" else lane.label,
                                     color = ArenaColors.TextPrimary,
                                     fontSize = 11.sp,
                                     lineHeight = 14.sp,
